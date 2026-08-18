@@ -1,3 +1,5 @@
+
+
 # credit_card_validator | Credit Card Validator
 A Dart package that validates credit card numbers, expiration dates, and security codes (CVV/CVC) of a credit card. It also determines the type of credit card as part of the validation process.
 
@@ -28,7 +30,7 @@ class CreditCardValidationBloc {
         var cvvResults = _ccValidator.validateCVV(cvv, ccNumResults.ccType);
         ...
 
-        if(ccNumResults.isPotentiallyValid) {
+        if(!ccNumResults.isPotentiallyValid) {
             # Call UI code that shows to the user their credit card number is invalid
             displayInvalidCardNumber();
         }
